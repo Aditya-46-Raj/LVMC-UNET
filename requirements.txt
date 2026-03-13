@@ -1,0 +1,15 @@
+--index-url https://download.pytorch.org/whl/cu124
+torch==2.5.1
+torchvision
+torchaudio
+timm==1.0.25
+bsconv==0.4.0
+tensorboardX==2.6.4
+thop==0.1.1
+tqdm
+scikit-learn
+Pillow
+numpy
+matplotlib
+causal-conv1d>=1.2.0
+mamba-ssm>=1.2.0

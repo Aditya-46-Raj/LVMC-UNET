@@ -18,11 +18,11 @@ class setting_config:
 
     datasets = 'DSB18'
     if datasets == 'isic18':
-        data_path = './data/isic2018/'
+        data_path = './datasets/ISIC2018/'
     elif datasets == 'isic17':
         data_path = './data/isic2017/'
     elif datasets == 'DSB18':
-        data_path = './data/DSB18/'
+        data_path = './datasets/DSB18/'
     elif datasets == 'MoNuSeg':
         data_path = './data/MoNuSeg/'
     elif datasets == 'TNBC':
